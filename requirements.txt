@@ -1,0 +1,2 @@
+XAMPP (Apache, PHP, MySQL, phpMyAdmin)
+A modern web browser
